@@ -1,0 +1,202 @@
+Onvif App Views - Privacy Policy
+Last updated: July 7, 2026
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SUMMARY
+Onvif App Views does NOT collect, store, transmit or 
+share any personal data. Everything stays on your 
+device and local network.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. INTRODUCTION
+
+Onvif App Views is an IP camera viewer application 
+developed by Cristian Gallo for Android TV, Fire TV, 
+Google TV and Android smartphones.
+
+This Privacy Policy explains how the App handles 
+information when you use it.
+
+By using Onvif App Views, you agree to the practices 
+described in this Privacy Policy.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+2. INFORMATION WE DO NOT COLLECT
+
+The App does NOT collect any of the following:
+
+- Personal information (name, email, phone number)
+- Location data (GPS or network-based)
+- Usage analytics or statistics
+- Crash reports sent to external servers
+- Camera video footage
+- Device identifiers (IMEI, Android ID, etc.)
+- Advertising identifiers
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+3. DATA STORED LOCALLY ON YOUR DEVICE
+
+The App stores the following information exclusively 
+on your device using a local SQLite database.
+This data NEVER leaves your device:
+
+- Camera IP addresses
+  Purpose: Connect to your cameras
+
+- Camera usernames and passwords
+  Purpose: Authenticate with your cameras
+
+- Camera names and custom labels
+  Purpose: Display and organize your cameras
+
+- App language preference (Italian or English)
+  Purpose: Display the app in your language
+
+All locally stored data can be deleted at any time 
+from App Settings using "Delete all cameras" option.
+Uninstalling the app removes all stored data.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+4. NETWORK USAGE
+
+The App communicates ONLY within your local 
+WiFi network:
+
+- WS-Discovery multicast
+  Purpose: Auto-discover ONVIF cameras on local network
+  External: NO - Local network only
+
+- ONVIF HTTP requests
+  Purpose: Authenticate and get camera information
+  External: NO - Local network only
+
+- RTSP video stream
+  Purpose: Receive live video from camera to device
+  External: NO - Local network only
+
+The App does NOT connect to any external servers,
+cloud services, analytics platforms or advertising 
+networks.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+5. VIDEO STREAMING
+
+Live video streams (RTSP) are received directly from 
+your cameras to your device.
+
+Video footage is NEVER:
+- Recorded by the App
+- Saved to any cloud service
+- Transmitted to any third party
+- Shared with the developer
+
+Thumbnail images (preview frames) are saved 
+locally on your device only.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+6. PERMISSIONS REQUIRED
+
+INTERNET
+Reason: Required to connect to IP cameras 
+on your local network via ONVIF and RTSP protocols.
+
+ACCESS_NETWORK_STATE
+Reason: Required to detect your WiFi connection 
+and read your local IP address for camera discovery.
+
+ACCESS_WIFI_STATE
+Reason: Required to read WiFi network information 
+needed for automatic camera discovery.
+
+CHANGE_WIFI_MULTICAST_STATE
+Reason: Required for WS-Discovery protocol to 
+automatically find ONVIF cameras on your network.
+
+WAKE_LOCK
+Reason: Required to keep the screen active 
+during live video playback.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+7. THIRD-PARTY SERVICES
+
+Onvif App Views does NOT use any third-party 
+services including:
+
+- Google Analytics          NOT USED
+- Firebase                  NOT USED
+- Facebook SDK              NOT USED
+- Advertising networks      NOT USED
+- Crash reporting services  NOT USED
+- Cloud storage             NOT USED
+- Social media SDKs         NOT USED
+- Any tracking services     NOT USED
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+8. CHILDREN PRIVACY
+
+Onvif App Views does not knowingly collect any 
+information from children under 13 years of age.
+
+The App does not collect any personal information 
+from any user regardless of age.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+9. DATA SECURITY
+
+Since no data is transmitted outside your device,
+there is no risk of data interception during 
+transmission.
+
+Camera credentials stored locally on your device 
+are protected by your device security system 
+(PIN, pattern, fingerprint, face unlock, etc.).
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+10. YOUR RIGHTS
+
+You have full control over your data:
+
+Delete all cameras
+How: Settings → Delete all cameras
+
+Delete individual camera  
+How: Long press on camera → Delete
+
+Delete all data
+How: Uninstall the app from your device
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+11. CHANGES TO THIS PRIVACY POLICY
+
+We may update this Privacy Policy from time to time.
+Any changes will be posted on this page with an 
+updated revision date at the top.
+
+We encourage you to review this Privacy Policy 
+periodically for any changes.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+12. CONTACT
+
+If you have any questions about this Privacy Policy
+please contact:
+
+Developer: Cristian Gallo
+GitHub: https://github.com/TUOUSERNAME/onvif_app_views
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+© 2026 Cristian Gallo - All rights reserved
